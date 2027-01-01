@@ -2,7 +2,6 @@ import { Container } from './styles'
 import reactIcon from '../../assets/react-icon.svg'
 import linkedin from '../../assets/linkedin.svg'
 import githubIcon from '../../assets/github.svg'
-import whatsapp from '../../assets/whatsapp.svg'
 import telegram from '../../assets/telegram.svg'
 import discordIcon from '../../assets/discordIcon.svg'
 import { personalData } from '../../utils/data/personal-data'
@@ -38,13 +37,6 @@ export function Footer() {
           rel="noreferrer"
         >
           <img src={githubIcon} alt="GitHub" />
-        </a>
-        <a
-          href={personalData.whatsapp}
-          target="_blank"
-          rel="noreferrer"
-        >
-          <img src={whatsapp} alt="Whatsapp" />
         </a>
         <a
           href={personalData.telegram}
