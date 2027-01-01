@@ -1,7 +1,7 @@
 # Pavlo Filonenko | Portfolio
 
 ## Project Description
-This is my personal portfolio website showcasing my skills, experience, and projects as a Frontend Developer with expertise in React, TypeScript, and modern web technologies.
+This is my personal portfolio website showcasing my skills, experience and projects as a software developer.
 
 ## Technologies Used
 - **React**: For creating dynamic and responsive user interfaces.
@@ -28,8 +28,8 @@ This is my personal portfolio website showcasing my skills, experience, and proj
    yarn run start
 
 Deployment
-This project is deployed and accessible online at pavlofilonenko.com.
+This project is deployed at https://philostech.github.io/portfoliopavlof/.
 
 Contact
-Feel free to reach out via email at pavel.filonenko1@gmail.com or connect on [LinkedIn](https://www.linkedin.com/in/pavlo-filonenko-65278820a/)
+Use the contact form on the site or connect on [LinkedIn](https://www.linkedin.com/in/pavlo-filonenko-65278820a/)
 .

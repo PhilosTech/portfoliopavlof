@@ -16,43 +16,33 @@ const Services = () => {
   const services = [
     {
       id: "01",
-      title: "Custom Software Development",
-      description: `I specialise in creating modern, scalable web applications tailored to your business needs. 
-        From sleek admin panels to engaging user interfaces, I deliver solutions that are both intuitive and high-performing. 
-        Each project undergoes rigorous testing to ensure reliability and seamless functionality across all devices.`,
+      title: "Web Applications",
+      description:
+        "Web apps built with React, Next.js and TypeScript, from admin panels and dashboards to customer-facing sites. I care about clear structure, accessibility and code that the next developer can read.",
     },
     {
       id: "02",
-      title: "Performance Optimisation",
-      description: `Boost the speed and responsiveness of your website with my performance optimisation services. 
-      I analyse and improve load times, reduce resource consumption, and ensure your application runs smoothly across all devices. 
-      Comprehensive testing guarantees consistent performance under various conditions.`,
+      title: "Back-End and APIs",
+      description:
+        "REST and GraphQL APIs with Node.js, NestJS and Express, backed by PostgreSQL or MongoDB. I also build real-time features with WebSockets and Socket.IO.",
     },
     {
       id: "03",
-      title: "Frontend Architecture Design",
+      title: "Mobile Apps",
       description:
-        `Crafting robust and maintainable frontend architectures is my forte. 
-        I design scalable structures using modern frameworks like React and TypeScript, enabling your application to handle growth and adapt to new business requirements seamlessly. 
-        Testing is integrated into every stage to ensure scalability and long-term reliability.`,
+        "Cross-platform apps with React Native and Expo, including navigation, authentication, multiple languages and accessibility.",
     },
     {
       id: "04",
-      title: "API Integration and Data Handling",
+      title: "Modernising Existing Products",
       description:
-        `I offer seamless API integration services, whether it’s RESTful APIs, GraphQL, or real-time WebSocket connections. 
-        I ensure your application efficiently interacts with external services, delivering reliable and secure data processing. 
-        Testing plays a critical role in validating data accuracy and system integrity.`,
+        "Moving older codebases to newer tools step by step, improving performance and adding tests, while keeping the product working for its users.",
     },
     {
       id: "05",
-      title: "Blockchain and Smart Contracts",
+      title: "Web3 Integration",
       description:
-        `Leverage the power of blockchain with my expertise in developing and integrating smart contracts using Solidity, Web3.js, and Ethereum. 
-        From secure contract development to seamless integration with decentralised applications, I help you create solutions that are both innovative and reliable. 
-        Each solution is thoroughly tested to ensure compliance, security, and functionality.
-
-`,
+        "Connecting web interfaces to smart contracts with Ethers.js and Web3.js: wallets, NFT marketplaces and staking.",
     },
   ];
 
@@ -63,7 +53,7 @@ const Services = () => {
   return (
     <Container id="services">
       <div className="about-text">
-        <h2>Services</h2>
+        <h2>What I do</h2>
       </div>
       <ScrollAnimation animateIn="fadeInUp" animateOnce={true}>
         <AccordionContainer>

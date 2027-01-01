@@ -1,6 +1,14 @@
 
 export const projectsData = [
     {
+        name: "Game Harbour",
+        tools: `['Next.js', 'React', 'TypeScript', 'PostgreSQL', 'Prisma', 'Socket.IO', 'Auth.js', 'next-intl', 'Tailwind CSS', 'Docker']`,
+        myRole: "Software Developer",
+        description: "Personal project: a portal for hosted party games. One person runs the game from a laptop or tablet, and players join from their phones with a room code. The first game is Living Chronicles, a narrative tabletop game with a human host. It has a game editor, live sessions over Socket.IO, and an English and Russian interface. I design the product and architecture, and build it with Claude Code, reviewing the changes myself.",
+        link: "https://github.com/PhilosTech/game-harbour",
+        live: "https://game-harbour-virid.vercel.app/en"
+    },
+    {
         name: "Aura Chat",
         tools: `[ "Next.js", "React.js", "Tailwind CSS", "Radix UI", "Supabase", "NextAuth.js", "PostgreSQL", "ProseMirror", "AI SDK (OpenAI, Fireworks)", "Framer Motion" ]`,
         myRole: "Full-Stack Developer",

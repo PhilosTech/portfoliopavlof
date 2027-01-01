@@ -36,7 +36,7 @@ export function Header() {
             Project
           </NavHashLink>
           <NavHashLink smooth to="#services" onClick={closeMenu}>
-          Services
+            What I do
           </NavHashLink>
           
           <NavHashLink smooth to="#contact" onClick={closeMenu}>

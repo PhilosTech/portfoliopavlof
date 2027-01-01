@@ -32,7 +32,7 @@ export function Hero() {
           animateOnce={true}
           delay={0.4 * 1000}
         >
-          <p>{` I'm a Professional `}</p>
+          <p>{` I'm a `}</p>
           <h3>{personalData.designation}</h3>
         </ScrollAnimation>
         <ScrollAnimation

@@ -96,6 +96,7 @@ code .function {
 
 a{
   display: inline-block;
+  color: inherit;
   vertical-align: middle;
   img {
     width: 3rem;

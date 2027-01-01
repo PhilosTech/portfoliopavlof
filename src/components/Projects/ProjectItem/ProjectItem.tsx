@@ -9,6 +9,7 @@ interface Props {
     description: string;
     myRole: string;
     link: string | null;
+    live?: string;
   };
 }
 
@@ -51,6 +52,16 @@ export function ProjectItem({ project }: Props) {
                 )}
               </span>
             </div>
+            {project.live && (
+              <div className="indent-1">
+                live:{" "}
+                <span className="function">
+                  <a href={project.live} target="_blank" rel="noreferrer">
+                    '{project.live}'
+                  </a>
+                </span>
+              </div>
+            )}
           </code>
         </pre>
       </section>

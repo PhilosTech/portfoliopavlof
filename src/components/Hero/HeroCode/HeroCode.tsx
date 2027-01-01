@@ -26,11 +26,11 @@ export function HeroCode({ yearExperience }: Props) {
             <div className="indent-1">
               skills:{" "}
               <span className="function">
-                ['React', 'NextJS', 'TypeScript', 'JavaScript', 'GraphQL',
-                'Tailwind CSS', 'Redux', 'React Query', 'Socket.IO', 'RESTful
-                APIs', 'Jest.js', 'Cypress', 'Vite.js', 'Node.js', 'Express.js',
-                'MongoDB', 'PostgreSQL', 'Supabase', 'GraphQL', 'CI/CD', 'Git',
-                ''Stripe', TDD', 'Webpack', 'Docker', 'AWS', 'Web3.js', 'Strapi']
+                ['TypeScript', 'React', 'Next.js', 'React Native', 'Expo',
+                'Tailwind CSS', 'Redux', 'React Query', 'Node.js', 'NestJS',
+                'Express.js', 'GraphQL', 'Socket.IO', 'PostgreSQL', 'Prisma',
+                'TypeORM', 'MongoDB', 'Supabase', 'Docker', 'AWS', 'CI/CD',
+                'Jest', 'Playwright', 'Web3.js', 'Claude Code']
               </span>
               ,
             </div>

@@ -16,11 +16,10 @@ export function About() {
           delay={0.1 * 1000}
         >
           <p>
-            I'm a web software developer dedicated to helping businesses create
-            robust and scalable web applications. Whether you need to build a
-            project from scratch, optimise an existing product, or enhance user
-            experience, I bring the skills and expertise to deliver solutions
-            that align with your goals.
+            I'm a software developer based in Manchester, UK. I've been
+            building for the web since 2017: I started with front-end, moved
+            into senior React roles, and now work across the whole stack, from
+            databases and APIs to web and mobile apps.
           </p>
         </ScrollAnimation>
         <ScrollAnimation
@@ -29,7 +28,7 @@ export function About() {
           style={{ marginTop: "2rem", marginBottom: "2rem" }}
           delay={0.15 * 1000}
         >
-          <p>Here's how I can help your projects:</p>
+          <p>What I work on:</p>
         </ScrollAnimation>
         <ul>
           <li>
@@ -40,10 +39,9 @@ export function About() {
               style={{ marginTop: "2rem", marginBottom: "2rem" }}
             >
               <p>
-                &#128073; <span>Modern Web Applications: </span> I specialise in
-                React and TypeScript to build intuitive, high-performance
-                interfaces, including projects that increased user engagement by
-                30%.
+                &#128073; <span>Web applications: </span> React, Next.js and
+                TypeScript are my main tools. I've used them for admin
+                panels, dashboards, online shops and blockchain products.
               </p>
             </ScrollAnimation>
           </li>
@@ -55,9 +53,9 @@ export function About() {
               style={{ marginTop: "2rem", marginBottom: "2rem" }}
             >
               <p>
-                &#128073; <span>Performance Optimisation: </span> I improve
-                application speed and responsiveness, reducing load times by
-                35-40% and delivering a smoother user experience.
+                &#128073; <span>Back-end and data: </span> I build APIs with
+                Node.js and NestJS, and work with PostgreSQL, MongoDB and
+                real-time features over WebSockets.
               </p>
             </ScrollAnimation>
           </li>
@@ -69,10 +67,9 @@ export function About() {
               style={{ marginTop: "2rem", marginBottom: "2rem" }}
             >
               <p>
-                &#128073; <span>Scalable Solutions: </span>
-                From single-page apps to complex platforms, I ensure your
-                projects are ready to handle growth and increased traffic
-                seamlessly.
+                &#128073; <span>Mobile apps: </span>
+                I build cross-platform apps with React Native and Expo, with
+                accessibility and multiple languages in mind.
               </p>
             </ScrollAnimation>
           </li>
@@ -84,10 +81,9 @@ export function About() {
               style={{ marginTop: "2rem", marginBottom: "2rem" }}
             >
               <p>
-                &#128073; <span>Reliable Development: </span>
-                By implementing test-driven development, I've significantly
-                reduced post-deployment bugs, ensuring smoother project
-                launches.
+                &#128073; <span>Testing and delivery: </span>
+                I write tests with Jest and Playwright, and use Docker, GitHub
+                Actions and AWS to get work into production.
               </p>
             </ScrollAnimation>
           </li>
@@ -99,10 +95,10 @@ export function About() {
               style={{ marginTop: "2rem", marginBottom: "2rem" }}
             >
               <p>
-                &#128073; <span>End-to-End Collaboration: </span>
-                I've successfully delivered 20+ projects, meeting tight
-                deadlines and exceeding client expectations through a clear,
-                result-oriented approach.
+                &#128073; <span>AI-assisted development: </span>
+                I wrote code by hand for years before AI agents came along.
+                Now I use Claude Code as a tool: I plan the work, review the
+                changes and answer for the result.
               </p>
             </ScrollAnimation>
           </li>
@@ -113,8 +109,8 @@ export function About() {
           delay={0.3 * 1000}
         >
           <p>
-            Let's collaborate to bring your vision to life with efficient,
-            user-focused, and scalable solutions that drive measurable results.
+            In my own time I build personal projects. The latest one is Game
+            Harbour, a portal for hosted party games.
           </p>
         </ScrollAnimation>
         <ScrollAnimation

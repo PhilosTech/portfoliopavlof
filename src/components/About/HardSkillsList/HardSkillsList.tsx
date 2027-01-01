@@ -2,8 +2,6 @@ import React from 'react'
 import ScrollAnimation from 'react-animate-on-scroll'
 import redux from "../../../assets/redux-icon.svg";
 import next from "../../../assets/next-icon.svg";
-import htmlIcon from "../../../assets/html-icon.svg";
-import cssIcon from "../../../assets/css-icon.svg";
 import jsIcon from "../../../assets/js-icon.svg";
 import nodeIcon from "../../../assets/node-icon.svg";
 import reactIcon from "../../../assets/react-icon.svg";
@@ -144,24 +142,6 @@ export default function HardSkillsList() {
         delay={0.23 * 1000}
       >
         <img src={tailwindIcon} alt="tailwind" />
-      </ScrollAnimation>
-    </div>
-    <div className="hability">
-      <ScrollAnimation
-        animateIn="fadeInUp"
-        animateOnce={true}
-        delay={0.24 * 1000}
-      >
-        <img src={htmlIcon} alt="Html" />
-      </ScrollAnimation>
-    </div>
-    <div className="hability">
-      <ScrollAnimation
-        animateIn="fadeInUp"
-        animateOnce={true}
-        delay={0.25 * 1000}
-      >
-        <img src={cssIcon} alt="Css" />
       </ScrollAnimation>
     </div>
   </div>
