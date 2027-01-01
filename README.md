@@ -31,5 +31,5 @@ Deployment
 This project is deployed at https://philostech.github.io/portfoliopavlof/.
 
 Contact
-Use the contact form on the site or connect on [LinkedIn](https://www.linkedin.com/in/pavlo-filonenko-65278820a/)
+Use the contact form on the site or connect on [LinkedIn](https://www.linkedin.com/in/pavlo-filonenko/)
 .
