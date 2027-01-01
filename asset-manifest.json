@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/portfoliopavlof/static/css/main.039bf95e.css",
-    "main.js": "/portfoliopavlof/static/js/main.7e00f7a7.js",
+    "main.js": "/portfoliopavlof/static/js/main.ad74e9c6.js",
     "static/media/PavloFilonenko.png": "/portfoliopavlof/static/media/PavloFilonenko.a38c3d029eb7397e803a.png",
     "static/media/Hello.gif": "/portfoliopavlof/static/media/Hello.d93720933c608f6178fb.gif",
     "static/media/sass-icon.svg": "/portfoliopavlof/static/media/sass-icon.3572f53ec4f404e921a9e8193cdb70fe.svg",
@@ -21,7 +21,6 @@
     "static/media/phone-icon.svg": "/portfoliopavlof/static/media/phone-icon.fc7195139d684fa2f6bb03b8b9816095.svg",
     "static/media/github.svg": "/portfoliopavlof/static/media/github.d344c0fc70ddfb6de253ddc40adcb086.svg",
     "static/media/vitejs-icon.svg": "/portfoliopavlof/static/media/vitejs-icon.3ace8ee7f1d0f5a0517a545bc8300bd3.svg",
-    "static/media/email-icon.svg": "/portfoliopavlof/static/media/email-icon.a5dd245e834641e729e77e40309039c4.svg",
     "static/media/redux-icon.svg": "/portfoliopavlof/static/media/redux-icon.b889eae0f899df274157cd466d3df1ed.svg",
     "static/media/html-icon.svg": "/portfoliopavlof/static/media/html-icon.185baee7db74b83bf22eec6a6def7644.svg",
     "static/media/css-icon.svg": "/portfoliopavlof/static/media/css-icon.212d777ae2db63edb235490d487dc292.svg",
@@ -33,10 +32,10 @@
     "static/media/webpack-icon.svg": "/portfoliopavlof/static/media/webpack-icon.13a2ec589b479c65954dd330a365fb7d.svg",
     "static/media/materialui-icon.svg": "/portfoliopavlof/static/media/materialui-icon.0d0922436ca57032d1e57713e94c356d.svg",
     "main.039bf95e.css.map": "/portfoliopavlof/static/css/main.039bf95e.css.map",
-    "main.7e00f7a7.js.map": "/portfoliopavlof/static/js/main.7e00f7a7.js.map"
+    "main.ad74e9c6.js.map": "/portfoliopavlof/static/js/main.ad74e9c6.js.map"
   },
   "entrypoints": [
     "static/css/main.039bf95e.css",
-    "static/js/main.7e00f7a7.js"
+    "static/js/main.ad74e9c6.js"
   ]
 }
